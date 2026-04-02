@@ -204,3 +204,8 @@ TX Blockchain Coreum Sologenic CosmWasm Precious Metals Gold Silver Platinum Pal
 
 Last Updated: February 24, 2026
 *Next Milestone: March 6, 2026 - TX Testnet Launch* 🚀
+
+## Related Repositories
+
+- **[TX](https://github.com/greg-gzillion/TX)** - PhoenixPME auction implementation
+- **[Claw-Coder](https://github.com/greg-gzillion/claw-coder)** - AI agent for compliance validation
